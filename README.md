@@ -1,4 +1,3 @@
-
 # TaskFlow – Task Management System
 
 TaskFlow is a web-based task management application built to help users organize tasks, manage projects, track progress, and improve productivity.
@@ -41,18 +40,12 @@ TaskFlow is a web-based task management application built to help users organize
 ## Installation
 
 1. Clone this repository into your web server directory.
-
 2. Create a MySQL database named `taskflow_db`.
-
-3. Import the required database tables. See the database setup instructions in this repository.
-
-4. Copy `config/database.local.php` from the example configuration if available, and update the database credentials.
-
-5. Start Apache and MySQL.
-
-6. Open the application in your browser:
-
-   `http://localhost/taskflow/`
+3. Create the required database tables.
+4. Copy `config/database.example.php` to `config/database.local.php`.
+5. Update the database credentials in `config/database.local.php`.
+6. Start Apache and MySQL.
+7. Open `http://localhost/taskflow/` in your browser.
 
 ## Security
 
@@ -70,3 +63,7 @@ Under development.
 ## Author
 
 Tewodros Yirga
+
+## License
+
+See the [LICENSE](LICENSE) file.
