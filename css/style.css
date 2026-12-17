@@ -1,0 +1,2168 @@
+
+/* =====================================
+   TASKFLOW - PROFESSIONAL MAIN STYLESHEET
+   Theme: Midnight Navy + Professional Blue
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font: 'Inter', sans-serif;
+
+    --bg: #101820;
+    --sidebar: #141F2B;
+    --surface: #1B2835;
+    --surface-hover: #263746;
+
+    --text: #F8FAFC;
+    --text-secondary: #94A3B8;
+    --secondary: #94A3B8;
+
+    --border: #30404E;
+
+    --primary: #0D9488;
+    --primary-hover: #0F766E;
+
+    --shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+}
+
+
+/* =====================================
+   TASKFLOW ENTERPRISE DESIGN SYSTEM
+===================================== */
+
+[data-theme="dark"] {
+    --bg: #101820;
+    --sidebar: #141F2B;
+    --surface: #1B2835;
+    --surface-hover: #263746;
+
+    --text: #F8FAFC;
+    --text-secondary: #94A3B8;
+
+    --border: #30404E;
+
+    --primary: #0D9488;
+    --primary-hover: #0F766E;
+
+    --shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+}
+
+[data-theme="light"] {
+    --bg: #F8FAFC;
+    --sidebar: #FFFFFF;
+    --surface: #FFFFFF;
+    --surface-hover: #F0FDFA;
+
+    --text: #101820;
+    --text-secondary: #64748B;
+
+    --border: #E2E8F0;
+
+    --primary: #0D9488;
+    --primary-hover: #0F766E;
+
+    --shadow: 0 4px 18px rgba(15, 23, 42, 0.045);
+}
+
+/* Professional status colors */
+
+.purple {
+    color: #A78BFA;
+    background: rgba(167, 139, 250, 0.12);
+}
+
+.green {
+    color: #34D399;
+    background: rgba(52, 211, 153, 0.12);
+}
+
+.blue {
+    color: #60A5FA;
+    background: rgba(96, 165, 250, 0.12);
+}
+
+.red {
+    color: #FB7185;
+    background: rgba(251, 113, 133, 0.12);
+}
+
+/* =====================================
+   GENERAL
+===================================== */
+
+body {
+    font-family: var(--font);
+    background: var(--bg);
+    color: var(--text);
+    transition: background 0.3s, color 0.3s;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+button:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+.sidebar {
+    width: 260px;
+    min-width: 260px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background: var(--sidebar);
+    border-right: 1px solid var(--border);
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 100;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    height: 85px;
+    padding: 0 25px;
+
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.brand-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+
+    background: var(--primary);
+    color: #FFFFFF;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sidebar-content {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.menu-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--text-secondary);
+
+    letter-spacing: 1.5px;
+    margin: 25px 10px 12px;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    width: 100%;
+    padding: 13px 14px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: transparent;
+    color: var(--text-secondary);
+
+    font-size: 13px;
+    font-weight: 500;
+    text-align: left;
+
+    transition: 0.2s;
+}
+
+.nav-link i {
+    width: 19px;
+    font-size: 15px;
+}
+
+.nav-link:hover {
+    background: var(--surface-hover);
+    color: var(--primary);
+}
+
+.nav-link.active {
+    background: var(--primary);
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+/* USER PROFILE */
+
+.sidebar-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 18px;
+    border-top: 1px solid var(--border);
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--primary);
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.profile-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.profile-info h4 {
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.profile-info p {
+    color: var(--text-secondary);
+    font-size: 10px;
+}
+
+.profile-menu {
+    border: none;
+    background: transparent;
+    color: var(--text-secondary);
+}
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+.main-content {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+    min-height: 100vh;
+}
+
+/* =====================================
+   TOPBAR
+===================================== */
+
+.topbar {
+    height: 85px;
+    padding: 0 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+}
+
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.breadcrumb {
+    color: var(--text-secondary);
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.breadcrumb span {
+    color: var(--text);
+}
+
+.topbar h2 {
+    font-size: 19px;
+}
+
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.icon-button {
+    width: 38px;
+    height: 38px;
+    border-radius: 9px;
+
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+.icon-button:hover {
+    background: var(--surface-hover);
+    color: var(--primary);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.notification-dot {
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+
+    background: #EF4444;
+    top: 7px;
+    right: 7px;
+}
+
+.create-button {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 11px 16px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: var(--primary);
+    color: #FFFFFF;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+.create-button:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+/* =====================================
+   PAGE CONTENT
+===================================== */
+
+.page-content {
+    padding: 30px 35px;
+}
+
+.page-section {
+    display: none;
+}
+
+.page-section.active {
+    display: block;
+}
+
+.welcome-section {
+    margin-bottom: 28px;
+}
+
+.welcome-section h1,
+.page-heading h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.welcome-section p,
+.page-heading p {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+/* =====================================
+   STATISTICS CARDS
+===================================== */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    padding: 21px;
+    border-radius: 12px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--primary);
+}
+
+.stat-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.stat-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 9px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.purple {
+    color: #A78BFA;
+    background: rgba(139, 92, 246, 0.13);
+}
+
+.green {
+    color: #10B981;
+    background: rgba(16, 185, 129, 0.13);
+}
+
+.blue {
+    color: #60A5FA;
+    background: rgba(59, 130, 246, 0.13);
+}
+
+.red {
+    color: #F87171;
+    background: rgba(239, 68, 68, 0.13);
+}
+
+.stat-card h2 {
+    font-size: 28px;
+    margin: 17px 0 5px;
+}
+
+.stat-card p {
+    font-size: 10px;
+    color: var(--text-secondary);
+}
+
+/* =====================================
+   DASHBOARD CONTENT
+===================================== */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 20px;
+}
+
+.content-card {
+    padding: 22px;
+    min-height: 290px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    box-shadow: var(--shadow);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    margin-bottom: 20px;
+}
+
+.card-header h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.card-header p {
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+.text-button {
+    border: none;
+    background: transparent;
+    color: var(--primary);
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.text-button:hover {
+    color: var(--primary-hover);
+}
+
+.text-button i {
+    margin-left: 5px;
+}
+
+.empty-state {
+    min-height: 190px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    text-align: center;
+}
+
+.empty-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--surface-hover);
+    color: var(--primary);
+
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.empty-state h3 {
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.empty-state p,
+.productivity-empty p {
+    color: var(--text-secondary);
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.productivity-empty {
+    min-height: 190px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.productivity-empty i {
+    font-size: 45px;
+    color: var(--primary);
+    margin-bottom: 18px;
+}
+
+/* =====================================
+   OTHER PAGE HEADINGS
+===================================== */
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   SMOOTH THEME TRANSITIONS
+===================================== */
+
+.sidebar,
+.topbar,
+.stat-card,
+.content-card,
+.icon-button,
+.nav-link {
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* =====================================
+   TASKFLOW - PROFESSIONAL UI COMPONENTS
+   STEP 3
+===================================== */
+
+/* GLOBAL TEXT RENDERING */
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* PROFESSIONAL BUTTONS */
+
+button {
+    font-family: inherit;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.create-button {
+    min-height: 42px;
+    padding: 11px 18px;
+    border-radius: 9px;
+    letter-spacing: 0.1px;
+    box-shadow: 0 2px 5px rgba(13, 148, 136, 0.15);
+}
+
+.create-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(13, 148, 136, 0.2);
+}
+
+.icon-button {
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+/* SIDEBAR POLISH */
+
+.brand {
+    letter-spacing: -0.8px;
+}
+
+.brand-icon {
+    box-shadow: 0 3px 10px rgba(13, 148, 136, 0.2);
+}
+
+.nav-link {
+    min-height: 44px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.nav-link.active {
+    box-shadow: inset 3px 0 0 #5EEAD4;
+}
+
+/* CARD DESIGN */
+
+.stat-card,
+.content-card {
+    border-radius: 14px;
+    transition: transform 0.2s ease,
+                border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.stat-card:hover,
+.content-card:hover {
+    box-shadow: var(--shadow);
+}
+
+.stat-card h2 {
+    font-weight: 700;
+    letter-spacing: -0.8px;
+}
+
+.card-header h3 {
+    font-weight: 650;
+    letter-spacing: -0.2px;
+}
+
+/* INPUTS AND SELECTS */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--surface);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.12);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--text-secondary);
+    opacity: 0.75;
+}
+
+/* LINKS */
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--primary-hover);
+}
+
+/* EMPTY STATES */
+
+.empty-icon {
+    background: rgba(13, 148, 136, 0.10);
+    border: 1px solid rgba(13, 148, 136, 0.12);
+}
+
+/* PAGE HEADINGS */
+
+.welcome-section h1,
+.page-heading h1 {
+    letter-spacing: -0.7px;
+    line-height: 1.3;
+}
+
+/* SCROLLBAR */
+
+.sidebar-content::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sidebar-content::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 10px;
+}
+
+/* ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
+/* =====================================
+   TASK MODAL - STEP 2
+===================================== */
+
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(5px);
+}
+
+.modal-backdrop.open {
+    display: flex;
+}
+
+.task-modal {
+    width: 100%;
+    max-width: 550px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+    animation: modalAppear 0.2s ease;
+}
+
+@keyframes modalAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.modal-header h2 {
+    margin: 0 0 7px;
+    color: var(--text);
+    font-size: 22px;
+}
+
+.modal-header p {
+    margin: 0;
+    color: var(--secondary);
+    font-size: 14px;
+}
+
+.modal-close {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface-hover);
+    color: var(--text);
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    background: var(--primary);
+    color: white;
+}
+
+#taskForm .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+#taskForm label {
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#taskForm input,
+#taskForm textarea,
+#taskForm select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+    font-size: 14px;
+}
+
+#taskForm input:focus,
+#taskForm textarea:focus,
+#taskForm select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.15);
+}
+
+#taskForm textarea {
+    resize: vertical;
+}
+
+#taskForm .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.modal-actions button {
+    min-height: 42px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.secondary-button {
+    background: var(--surface-hover);
+    color: var(--text);
+    border: 1px solid var(--border) !important;
+}
+
+.create-button {
+    background: var(--primary);
+    color: white;
+}
+
+.create-button:hover {
+    background: var(--primary-hover);
+}
+
+@media (max-width: 500px) {
+    .task-modal {
+        padding: 20px;
+    }
+
+    #taskForm .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .modal-actions {
+        flex-direction: column-reverse;
+    }
+
+    .modal-actions button {
+        width: 100%;
+    }
+}
+
+/* =====================================
+   MY TASKS TABLE - LAYOUT IMPROVEMENT
+===================================== */
+
+#tasks .content-card {
+    width: 100%;
+    min-width: 0;
+    margin-top: 25px;
+    padding: 24px;
+    overflow: hidden;
+}
+
+#tasks .card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+#tasks .card-header h2 {
+    margin: 0 0 6px;
+    font-size: 20px;
+}
+
+#tasks .card-header p {
+    margin: 0;
+    color: var(--secondary);
+}
+
+#tasks .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+#tasks .tasks-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: separate;
+    border-spacing: 0;
+    text-align: left;
+}
+
+#tasks .tasks-table th {
+    padding: 17px 20px;
+    background: var(--surface-hover);
+    color: var(--secondary);
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+#tasks .tasks-table td {
+    padding: 20px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.7;
+    vertical-align: middle;
+}
+
+#tasks .tasks-table tbody tr:hover {
+    background: var(--surface-hover);
+}
+
+#tasks .tasks-table td:first-child {
+    min-width: 230px;
+}
+
+#tasks .tasks-table td:first-child strong {
+    font-size: 15px;
+}
+
+#tasks .tasks-table td:first-child small {
+    display: inline-block;
+    margin-top: 5px;
+    color: var(--secondary);
+    overflow-wrap: anywhere;
+}
+
+#tasks .empty-tasks {
+    padding: 45px 20px !important;
+    text-align: center;
+    color: var(--secondary);
+}
+
+#tasks .priority-high {
+    color: #EF4444;
+    font-weight: 700;
+}
+
+#tasks .priority-medium {
+    color: #F59E0B;
+    font-weight: 700;
+}
+
+#tasks .priority-low {
+    color: #10B981;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    #tasks .content-card {
+        padding: 16px;
+    }
+
+    #tasks .card-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #tasks .card-header button {
+        width: 100%;
+    }
+}
+
+/* TASK ACTION BUTTONS */
+
+.task-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-actions button {
+    padding: 8px 12px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: var(--surface-hover);
+    color: var(--text);
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.task-actions .edit-task:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.task-actions .delete-task:hover {
+    background: #DC2626;
+    color: white;
+}
+/* ==============================
+   RECENT TASKS - DASHBOARD
+============================== */
+
+.recent-tasks-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.recent-task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 15px 16px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: background 0.2s ease;
+}
+
+.recent-task-item:hover {
+    background: var(--surface-hover);
+}
+
+.recent-task-info {
+    min-width: 0;
+}
+
+.recent-task-info strong {
+    display: block;
+    color: var(--text);
+    overflow-wrap: anywhere;
+}
+
+.recent-task-info small {
+    display: block;
+    margin-top: 5px;
+    color: var(--secondary);
+}
+
+.recent-task-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.recent-task-status {
+    font-size: 12px;
+    border-radius: 999px;
+    padding: 5px 10px;
+    background: var(--surface-hover);
+    color: var(--text);
+}
+
+@media (max-width: 600px) {
+    .recent-task-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+/* ==============================
+   PROJECTS MANAGEMENT
+============================== */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.project-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-3px);
+    background: var(--surface-hover);
+}
+
+.project-card h3 {
+    color: var(--text);
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.project-card p {
+    color: var(--secondary);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.project-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: var(--surface-hover);
+    color: var(--text);
+    font-size: 12px;
+}
+
+.project-dates {
+    color: var(--secondary);
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.project-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.project-actions button {
+    border: 1px solid var(--border);
+    padding: 8px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    background: var(--surface-hover);
+    color: var(--text);
+}
+
+.project-actions button:hover {
+    border-color: var(--primary);
+}
+
+.project-actions .delete-project:hover {
+    color: #EF4444;
+}
+/* ==============================
+   KANBAN BOARD
+============================== */
+
+.kanban-board {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(260px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+    align-items: start;
+}
+
+.kanban-column {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    min-height: 400px;
+}
+
+.kanban-column-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+.kanban-column-header h3 {
+    color: var(--text);
+    font-size: 15px;
+}
+
+.kanban-column-header span {
+    background: var(--surface-hover);
+    color: var(--text);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.kanban-tasks {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 320px;
+    padding: 4px;
+    border-radius: 8px;
+    transition: background 0.2s ease;
+}
+
+.kanban-tasks.drag-over {
+    background: var(--surface-hover);
+}
+
+.kanban-task {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 15px;
+    cursor: grab;
+}
+
+.kanban-task:active {
+    cursor: grabbing;
+}
+
+.kanban-task h4 {
+    color: var(--text);
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.kanban-task p {
+    color: var(--secondary);
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.kanban-task small {
+    color: var(--secondary);
+}
+
+.kanban-empty {
+    text-align: center;
+    color: var(--secondary);
+    font-size: 13px;
+    padding: 25px 10px;
+}
+
+@media (max-width: 900px) {
+    .kanban-board {
+        grid-template-columns: 1fr;
+    }
+
+    .kanban-column {
+        min-height: 250px;
+    }
+}
+
+/* ==============================
+   CALENDAR
+============================== */
+
+.calendar-container {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    margin-top: 25px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.calendar-header h2 {
+    color: var(--text);
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.calendar-header p {
+    color: var(--secondary);
+    font-size: 13px;
+}
+
+.calendar-navigation {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.calendar-navigation button {
+    background: var(--surface-hover);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 14px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.calendar-navigation button:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.calendar-weekdays,
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.calendar-weekdays {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 12px;
+    margin-bottom: 8px;
+}
+
+.calendar-weekdays div {
+    color: var(--secondary);
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.calendar-day {
+    min-height: 105px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 3px;
+    padding: 9px;
+    background: var(--bg);
+    cursor: pointer;
+    transition: 0.2s ease;
+    min-width: 0;
+}
+
+.calendar-day:hover {
+    background: var(--surface-hover);
+    border-color: var(--primary);
+}
+
+.calendar-day.other-month {
+    opacity: 0.35;
+}
+
+.calendar-day.today {
+    border: 2px solid var(--primary);
+}
+
+.calendar-day.selected {
+    background: var(--surface-hover);
+    border-color: var(--primary);
+}
+
+.calendar-day-number {
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.calendar-task-dot {
+    display: block;
+    background: var(--primary);
+    color: white;
+    font-size: 10px;
+    padding: 4px 6px;
+    border-radius: 4px;
+    margin-top: 4px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.calendar-more {
+    color: var(--secondary);
+    font-size: 10px;
+    margin-top: 4px;
+}
+
+.calendar-task-card {
+    margin-top: 22px;
+}
+
+.calendar-task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.calendar-task-item:last-child {
+    border-bottom: none;
+}
+
+.calendar-task-item strong {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.calendar-task-item small {
+    display: block;
+    color: var(--secondary);
+    margin-top: 5px;
+}
+
+.calendar-empty {
+    color: var(--secondary);
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    .calendar-container {
+        padding: 12px;
+    }
+
+    .calendar-day {
+        min-height: 70px;
+        padding: 5px;
+        margin: 2px;
+    }
+
+    .calendar-day-number {
+        font-size: 11px;
+    }
+
+    .calendar-task-dot {
+        font-size: 8px;
+        padding: 3px;
+    }
+
+    .calendar-weekdays div {
+        font-size: 10px;
+    }
+}
+
+/* ==============================
+   ANALYTICS DASHBOARD
+============================== */
+
+.analytics-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.analytics-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.analytics-stat-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-hover);
+    color: var(--primary);
+    border-radius: 10px;
+    font-size: 19px;
+    flex-shrink: 0;
+}
+
+.analytics-stat-card p {
+    color: var(--secondary);
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.analytics-stat-card h2 {
+    color: var(--text);
+    font-size: 25px;
+}
+
+.analytics-completion-card {
+    margin-top: 22px;
+}
+
+.analytics-completion-card .card-header {
+    align-items: center;
+}
+
+#completionPercentage {
+    color: var(--primary);
+    font-size: 26px;
+}
+
+.completion-progress {
+    width: 100%;
+    height: 12px;
+    background: var(--surface-hover);
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.completion-progress-bar {
+    width: 0%;
+    height: 100%;
+    background: var(--primary);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.analytics-charts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 22px;
+}
+
+.analytics-charts .content-card {
+    min-width: 0;
+}
+
+.analytics-chart-container {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    margin-top: 15px;
+}
+
+@media (max-width: 1100px) {
+    .analytics-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .analytics-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .analytics-charts {
+        grid-template-columns: 1fr;
+    }
+
+    .analytics-chart-container {
+        height: 260px;
+    }
+}
+
+/* ==============================
+   SETTINGS PAGE
+============================== */
+
+.settings-card {
+    margin-top: 22px;
+}
+
+.settings-card .card-header {
+    margin-bottom: 22px;
+}
+
+.settings-card .card-header h3 {
+    color: var(--text);
+    font-size: 16px;
+}
+
+.settings-card .card-header h3 i {
+    color: var(--primary);
+    margin-right: 8px;
+}
+
+.settings-card .card-header p {
+    color: var(--secondary);
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.settings-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.settings-card .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.settings-card .form-group label {
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.settings-card input,
+.settings-card select {
+    width: 100%;
+    padding: 12px 14px;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+}
+
+.settings-card input:focus,
+.settings-card select:focus {
+    border-color: var(--primary);
+}
+
+.settings-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.settings-option strong {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.settings-option p {
+    color: var(--secondary);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.settings-option select {
+    width: 180px;
+    padding: 10px;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.settings-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.settings-card button {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.settings-card .primary-button {
+    background: var(--primary);
+    color: white;
+}
+
+.settings-card .primary-button:hover {
+    background: var(--primary-hover);
+}
+
+.settings-card .secondary-button {
+    background: var(--surface-hover);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+.settings-card .secondary-button:hover {
+    border-color: var(--primary);
+}
+
+.settings-card .danger-button {
+    background: #DC2626;
+    color: white;
+}
+
+.settings-card .danger-button:hover {
+    background: #B91C1C;
+}
+
+.danger-zone {
+    border-color: #DC2626;
+}
+
+.danger-zone .card-header h3 i {
+    color: #DC2626;
+}
+
+@media (max-width: 700px) {
+    .settings-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-option {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .settings-option select {
+        width: 100%;
+    }
+}
+
+/* =====================================
+   NOTIFICATION SYSTEM
+===================================== */
+
+.topbar-actions {
+    position: relative;
+}
+
+.notification-button {
+    position: relative;
+}
+
+.notification-dot {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 9px;
+    height: 9px;
+    background: #EF4444;
+    border: 2px solid var(--surface);
+    border-radius: 50%;
+    display: none;
+}
+
+.notification-dot.active {
+    display: block;
+}
+
+.notification-panel {
+    position: absolute;
+    top: 55px;
+    right: 70px;
+    width: 340px;
+    max-height: 420px;
+    overflow-y: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    display: none;
+}
+
+.notification-panel.active {
+    display: block;
+}
+
+.notification-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+.notification-header h3 {
+    margin: 0 0 5px;
+    color: var(--text);
+    font-size: 16px;
+}
+
+.notification-header p {
+    margin: 0;
+    color: var(--secondary);
+    font-size: 12px;
+}
+
+#markAllReadButton {
+    border: none;
+    background: transparent;
+    color: var(--primary);
+    cursor: pointer;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.notification-list {
+    padding: 8px;
+}
+
+.notification-item {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.notification-item:last-child {
+    border-bottom: none;
+}
+
+.notification-item.unread {
+    background: var(--surface-hover);
+}
+
+.notification-icon {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: rgba(13, 148, 136, 0.12);
+    color: var(--primary);
+}
+
+.notification-content h4 {
+    margin: 0 0 5px;
+    color: var(--text);
+    font-size: 13px;
+}
+
+.notification-content p {
+    margin: 0;
+    color: var(--secondary);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.empty-notifications {
+    padding: 20px;
+    text-align: center;
+    color: var(--secondary);
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .notification-panel {
+        position: fixed;
+        top: 75px;
+        right: 12px;
+        left: 12px;
+        width: auto;
+        max-width: none;
+    }
+}
+.notification-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#clearAllNotificationsButton {
+    border: none;
+    background: transparent;
+    color: #EF4444;
+    cursor: pointer;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+#clearAllNotificationsButton:hover {
+    text-decoration: underline;
+}
+.delete-notification-button {
+    border: none;
+    background: transparent;
+    color: var(--secondary);
+    cursor: pointer;
+    font-size: 15px;
+    padding: 5px;
+    margin-left: auto;
+    align-self: flex-start;
+    flex-shrink: 0;
+}
+
+.delete-notification-button:hover {
+    color: #EF4444;
+    background: rgba(239, 68, 68, 0.1);
+    border-radius: 5px;
+}
+
+.notification-item {
+    align-items: flex-start;
+}
+/* =====================================
+   AUTHENTICATION PAGES
+===================================== */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    background: var(--bg);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 440px;
+    padding: 36px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.auth-card h1 {
+    color: var(--text);
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.auth-card > p {
+    color: var(--secondary);
+    margin-bottom: 24px;
+}
+
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.auth-card label {
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg);
+    color: var(--text);
+    outline: none;
+}
+
+.auth-card input:focus {
+    border-color: var(--primary);
+}
+
+.auth-card .primary-button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 13px;
+    cursor: pointer;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 14px;
+}
+
+.auth-footer a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+.auth-errors,
+.auth-success {
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: 13px;
+}
+
+.auth-errors {
+    background: rgba(239, 68, 68, 0.1);
+    color: #EF4444;
+}
+
+.auth-success {
+    background: rgba(16, 185, 129, 0.1);
+    color: #10B981;
+}
+/* LOGGED-IN USER */
+
+/* LOGGED-IN USER AND LOGOUT */
+
+.user-name {
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    padding: 0 8px;
+}
+
+.topbar-actions a.create-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 14px;
+    min-height: 38px;
+    border-radius: 9px;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.topbar-actions a.create-button:hover {
+    background: var(--surface-hover);
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+@media (max-width: 600px) {
+    .topbar-actions {
+        gap: 7px;
+    }
+
+    .user-name {
+        display: none;
+    }
+
+    .topbar-actions a.create-button {
+        padding: 9px 10px;
+    }
+}
+/* TASKFLOW AUTHENTICATION DARK THEME */
+
+.auth-container {
+    background-color: #101820 !important;
+    min-height: 100vh;
+}
+
+.auth-card {
+    background-color: #1B2835 !important;
+    border: 1px solid #30404E;
+    color: #F8FAFC;
+}
+
+.auth-card h1,
+.auth-card label {
+    color: #F8FAFC;
+}
+
+.auth-card > p {
+    color: #94A3B8;
+}
+
+.auth-card input {
+    background-color: #101820;
+    color: #F8FAFC;
+    border-color: #30404E;
+}
+
+.auth-card input::placeholder {
+    color: #94A3B8;
+}

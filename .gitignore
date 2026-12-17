@@ -1,0 +1,30 @@
+
+# Local database credentials
+config/database.local.php
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database backups and exports
+*.sql
+*.sql.gz
+*.zip
+*.bak
+*.backup
+
+# Backup directories
+taskflow-backup/
+backups/
+database/backups/
+
+# Composer dependencies
+/vendor/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
