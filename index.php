@@ -202,7 +202,7 @@ require_once __DIR__ . "/config/csrf.php";
 
                 <div class="welcome-section">
                     <div>
-                        <h1>Welcome back, Tewodros! 👋</h1>
+                        <h1>Welcome back, <?= htmlspecialchars($_SESSION["user_name"] ?? "User", ENT_QUOTES, "UTF-8") ?>! 👋</h1>
                         <p>Here's what's happening with your tasks today.</p>
                     </div>
                 </div>
