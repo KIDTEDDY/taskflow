@@ -6,7 +6,8 @@
 $basePath = getenv("APP_BASE_PATH");
 
 if ($basePath === false) {
-    $basePath = "/taskflow";
+    $isProduction = !empty($_SERVER["RENDER"]);
+    $basePath = $isProduction ? "" : "/taskflow";
 }
 
 define("APP_BASE_PATH", rtrim($basePath, "/"));
