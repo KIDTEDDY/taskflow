@@ -9,7 +9,10 @@ require_once __DIR__ . "/config/csrf.php";
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="<?= htmlspecialchars(generateCsrfToken(), ENT_QUOTES, 'UTF-8') ?>">
 
-    <title>Task Management</title>
+    <title>TaskFlow - Smart Task Management</title>
+
+<!-- Professional Browser Tab Icon -->
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
