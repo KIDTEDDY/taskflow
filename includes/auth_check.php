@@ -12,6 +12,6 @@ if (
     $_SESSION = [];
     session_destroy();
 
-    header("Location: /taskflow/auth/login.php");
+    header("Location: " . APP_BASE_PATH . "/auth/login.php");
     exit;
 }

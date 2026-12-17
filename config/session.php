@@ -1,6 +1,17 @@
 
 <?php
 
+// Application base path:
+// Local XAMPP: /taskflow
+// Production: empty string
+$basePath = getenv("APP_BASE_PATH");
+
+if ($basePath === false) {
+    $basePath = "/taskflow";
+}
+
+define("APP_BASE_PATH", rtrim($basePath, "/"));
+
 // Configure secure session handling
 if (session_status() === PHP_SESSION_NONE) {
 
@@ -10,7 +21,7 @@ if (session_status() === PHP_SESSION_NONE) {
 
     session_set_cookie_params([
         "lifetime" => 0,
-        "path" => "/taskflow/",
+        "path" => APP_BASE_PATH . "/",
         "domain" => "",
         "secure" => !empty($_SERVER["HTTPS"]) && $_SERVER["HTTPS"] !== "off",
         "httponly" => true,
