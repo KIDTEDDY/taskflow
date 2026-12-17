@@ -1,5 +1,8 @@
 FROM php:8.2-apache
 
+# Install CA certificates for secure database connections
+RUN apt-get update && apt-get install -y ca-certificates && rm -rf /var/lib/apt/lists/*
+
 # Install PHP database extensions
 RUN docker-php-ext-install pdo_mysql mysqli
 
