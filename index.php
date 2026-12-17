@@ -12,7 +12,7 @@ require_once __DIR__ . "/config/csrf.php";
     <title>TaskFlow - Smart Task Management</title>
 
 <!-- Professional Browser Tab Icon -->
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
