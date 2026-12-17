@@ -101,12 +101,23 @@ require_once __DIR__ . "/config/csrf.php";
         <!-- USER PROFILE -->
         <div class="sidebar-profile">
 
-            <div class="avatar">TY</div>
+            <?php
+$userName = $_SESSION["user_name"] ?? "User";
+$nameParts = preg_split('/\s+/', trim($userName));
+$initials = strtoupper(
+    mb_substr($nameParts[0], 0, 1) .
+    (isset($nameParts[1]) ? mb_substr($nameParts[1], 0, 1) : "")
+);
+?>
 
-            <div class="profile-info">
-                <h4>Tewodros Yirga</h4>
-                <p>Free Account</p>
-            </div>
+<div class="avatar">
+    <?= htmlspecialchars($initials, ENT_QUOTES, "UTF-8") ?>
+</div>
+
+<div class="profile-info">
+    <h4><?= htmlspecialchars($userName, ENT_QUOTES, "UTF-8") ?></h4>
+    <p>Free Account</p>
+</div>
 
             <button class="profile-menu" aria-label="Profile menu">
                 <i class="fa-solid fa-ellipsis"></i>
